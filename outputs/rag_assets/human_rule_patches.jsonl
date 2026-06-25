@@ -1,0 +1,28 @@
+{"scope": "Manual04", "trigger": "个人防护装备题", "instruction": "只带 Manual04_3。Manual04_1是禁止改装/原厂附件警告；Manual04_2是设备警示标签位置。"}
+{"scope": "Manual04", "trigger": "化油器题", "instruction": "不要说“吹风机没有化油器调节功能”；应按L/H/T三颗螺钉、预热、怠速、低速/高速油针说明。"}
+{"scope": "Manual18", "trigger": "Manual18_71", "instruction": "只用于发电机AC/DC输出技术参数表；不得用于燃油安全、机器标识、精密设备供电、一般操作题。"}
+{"scope": "Manual18", "trigger": "Manual18_72", "instruction": "只用于电路图/线路连接题。"}
+{"scope": "Manual18", "trigger": "识别码/机器标识", "instruction": "优先使用Manual18_0和Manual18_1，不要用技术参数表替代。"}
+{"scope": "Manual06", "trigger": "Dish_washer_07", "instruction": "废弃处理/不可作为生活垃圾处理图；不进入普通洗碗机操作题。"}
+{"scope": "Manual06", "trigger": "Dish_washer_04/05/06", "instruction": "只作为空载上层篮高度调节的补充图；满载或其它篮架问题需复核。"}
+{"scope": "Manual01", "trigger": "air_conditioner_01", "instruction": "遥控器整体按键说明图；无遥控器手动操作题不要带它，应使用室内机手动操作相关图。"}
+{"scope": "Manual28", "trigger": "单一烤箱配件题", "instruction": "问油脂过滤器只带oven_14；问滑动搁架只带oven_15；问烤架烤盘套装以oven_13为主。"}
+{"scope": "Manual16", "trigger": "Manual16_37/38", "instruction": "Manual16_37不存在；Manual16_38官方重复引用保留，但仅用于EDA扫描/压力管理/手掌接触金属边框相关题。"}
+{"scope": "Manual14", "trigger": "exercise_bikes_01/02", "instruction": "exercise_bikes_01用于控制台安装；exercise_bikes_02用于下部显示数据区。"}
+{"scope": "Manual11", "trigger": "drill0_07/drill0_13", "instruction": "这两张是未引用额外图，不进正式答案图片数组。"}
+{"scope": "全局", "trigger": "精准带图原则", "instruction": "每张图必须能被答案中的一句话明确解释；不要把同一章节连续图整组带上。"}
+{"scope": "全局", "trigger": "连续步骤题", "instruction": "步骤题可以多图，但必须一图对应一个关键步骤；不能用“相关章节”作为带图理由。"}
+{"scope": "Manual04", "trigger": "个人防护装备题", "instruction": "只带 Manual04_3。Manual04_1是禁止改装/原厂附件警告；Manual04_2是设备警示标签位置。"}
+{"scope": "Manual04", "trigger": "化油器题", "instruction": "不要说“吹风机没有化油器调节功能”；应按L/H/T三颗螺钉、预热、怠速、低速/高速油针说明。"}
+{"scope": "Manual18", "trigger": "Manual18_71", "instruction": "只用于发电机AC/DC输出技术参数表；不得用于燃油安全、机器标识、精密设备供电、一般操作题。"}
+{"scope": "Manual18", "trigger": "Manual18_72", "instruction": "只用于电路图/线路连接题。"}
+{"scope": "Manual18", "trigger": "识别码/机器标识", "instruction": "优先使用Manual18_0和Manual18_1，不要用技术参数表替代。"}
+{"scope": "Manual06", "trigger": "Dish_washer_07", "instruction": "废弃处理/不可作为生活垃圾处理图；不进入普通洗碗机操作题。"}
+{"scope": "Manual06", "trigger": "Dish_washer_04/05/06", "instruction": "只作为空载上层篮高度调节的补充图；满载或其它篮架问题需复核。"}
+{"scope": "Manual01", "trigger": "air_conditioner_01", "instruction": "遥控器整体按键说明图；无遥控器手动操作题不要带它，应使用室内机手动操作相关图。"}
+{"scope": "Manual28", "trigger": "单一烤箱配件题", "instruction": "问油脂过滤器只带oven_14；问滑动搁架只带oven_15；问烤架烤盘套装以oven_13为主。"}
+{"scope": "Manual16", "trigger": "Manual16_37/38", "instruction": "Manual16_37不存在；Manual16_38官方重复引用保留，但仅用于EDA扫描/压力管理/手掌接触金属边框相关题。"}
+{"scope": "Manual14", "trigger": "exercise_bikes_01/02", "instruction": "exercise_bikes_01用于控制台安装；exercise_bikes_02用于下部显示数据区。"}
+{"scope": "Manual11", "trigger": "drill0_07/drill0_13", "instruction": "这两张是未引用额外图，不进正式答案图片数组。"}
+{"scope": "全局", "trigger": "精准带图原则", "instruction": "每张图必须能被答案中的一句话明确解释；不要把同一章节连续图整组带上。"}
+{"scope": "全局", "trigger": "连续步骤题", "instruction": "步骤题可以多图，但必须一图对应一个关键步骤；不能用“相关章节”作为带图理由。"}

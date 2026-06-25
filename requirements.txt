@@ -1,0 +1,9 @@
+# Runtime uses standard-library HTTP and urllib for the main API.
+# Install a CUDA-compatible torch build first if your server requires a custom index.
+openpyxl>=3.1.2
+pillow>=10.0.0
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.49.0
+accelerate>=1.0.0
+qwen-vl-utils>=0.0.8

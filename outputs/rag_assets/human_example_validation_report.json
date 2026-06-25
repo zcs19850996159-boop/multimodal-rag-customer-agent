@@ -1,0 +1,385 @@
+{
+  "manual_examples": 350,
+  "policy_examples": 50,
+  "evidence_packs": 400,
+  "sft_messages": 272,
+  "manual_exact_top": 350,
+  "missing_packs": 0,
+  "image_mismatches": 0,
+  "invalid_image_ids": 0,
+  "pic_image_mismatches": 76,
+  "image_without_pic_examples": 33,
+  "policy_source_counts": {
+    "human_policy_example": 50
+  },
+  "policy_answer_mismatches": 0,
+  "critical_ids": {
+    "70": {
+      "library_images": [
+        "Manual01_0",
+        "Manual01_1",
+        "air_conditioner_01"
+      ],
+      "pack_images": [
+        "Manual01_0",
+        "Manual01_1",
+        "air_conditioner_01"
+      ],
+      "pic_count": 3,
+      "image_count": 3,
+      "top_exact": true
+    },
+    "115": {
+      "library_images": [
+        "Manual14_21",
+        "Manual14_22",
+        "exercise_bikes_02"
+      ],
+      "pack_images": [
+        "Manual14_21",
+        "Manual14_22",
+        "exercise_bikes_02"
+      ],
+      "pic_count": 3,
+      "image_count": 3,
+      "top_exact": true
+    },
+    "243": {
+      "library_images": [
+        "Manual09_42",
+        "Manual09_43",
+        "Manual09_44"
+      ],
+      "pack_images": [
+        "Manual09_42",
+        "Manual09_43",
+        "Manual09_44"
+      ],
+      "pic_count": 3,
+      "image_count": 3,
+      "top_exact": true
+    },
+    "249": {
+      "library_images": [
+        "Manual09_161",
+        "Manual09_162",
+        "Manual09_163",
+        "Manual09_164",
+        "Manual09_165",
+        "Manual09_166",
+        "Manual09_167"
+      ],
+      "pack_images": [
+        "Manual09_161",
+        "Manual09_162",
+        "Manual09_163",
+        "Manual09_164",
+        "Manual09_165",
+        "Manual09_166",
+        "Manual09_167"
+      ],
+      "pic_count": 7,
+      "image_count": 7,
+      "top_exact": true
+    },
+    "259": {
+      "library_images": [
+        "Manual09_239",
+        "Manual09_240",
+        "Manual09_241"
+      ],
+      "pack_images": [
+        "Manual09_239",
+        "Manual09_240",
+        "Manual09_241"
+      ],
+      "pic_count": 3,
+      "image_count": 3,
+      "top_exact": true
+    },
+    "289": {
+      "library_images": [
+        "Manual10_97",
+        "Manual10_98",
+        "Camera_31",
+        "Manual10_100",
+        "Manual10_101"
+      ],
+      "pack_images": [
+        "Manual10_97",
+        "Manual10_98",
+        "Camera_31",
+        "Manual10_100",
+        "Manual10_101"
+      ],
+      "pic_count": 5,
+      "image_count": 5,
+      "top_exact": true
+    },
+    "313": {
+      "library_images": [
+        "Manual15_6",
+        "Manual15_7",
+        "Manual15_8",
+        "Manual15_9",
+        "fax_08",
+        "Manual15_10",
+        "Manual15_11",
+        "Manual15_12"
+      ],
+      "pack_images": [
+        "Manual15_6",
+        "Manual15_7",
+        "Manual15_8",
+        "Manual15_9",
+        "fax_08",
+        "Manual15_10",
+        "Manual15_11",
+        "Manual15_12"
+      ],
+      "pic_count": 8,
+      "image_count": 8,
+      "top_exact": true
+    },
+    "372": {
+      "library_images": [
+        "Manual24_50",
+        "Manual24_51",
+        "Manual24_52",
+        "Manual24_53"
+      ],
+      "pack_images": [
+        "Manual24_50",
+        "Manual24_51",
+        "Manual24_52",
+        "Manual24_53"
+      ],
+      "pic_count": 4,
+      "image_count": 4,
+      "top_exact": true
+    },
+    "411": {
+      "library_images": [
+        "Manual32_4",
+        "Manual32_5",
+        "Manual32_6",
+        "Manual32_7"
+      ],
+      "pack_images": [
+        "Manual32_4",
+        "Manual32_5",
+        "Manual32_6",
+        "Manual32_7"
+      ],
+      "pic_count": 4,
+      "image_count": 4,
+      "top_exact": true
+    }
+  },
+  "samples": {
+    "image_mismatches": [],
+    "invalid_image_ids": [],
+    "pic_mismatches": [
+      {
+        "id": "66",
+        "pic_count": 3,
+        "image_count": 2,
+        "image_ids": [
+          "Manual04_17",
+          "Manual04_42"
+        ]
+      },
+      {
+        "id": "72",
+        "pic_count": 2,
+        "image_count": 6,
+        "image_ids": [
+          "air_conditioner_01",
+          "Manual01_2",
+          "Manual01_3",
+          "Manual01_4",
+          "Manual01_5",
+          "Manual01_22"
+        ]
+      },
+      {
+        "id": "77",
+        "pic_count": 1,
+        "image_count": 3,
+        "image_ids": [
+          "Manual01_19",
+          "Manual01_20",
+          "Manual01_24"
+        ]
+      },
+      {
+        "id": "82",
+        "pic_count": 3,
+        "image_count": 4,
+        "image_ids": [
+          "Manual01_29",
+          "Manual01_30",
+          "Manual01_31",
+          "Manual01_32"
+        ]
+      },
+      {
+        "id": "84",
+        "pic_count": 1,
+        "image_count": 4,
+        "image_ids": [
+          "Manual01_29",
+          "Manual01_30",
+          "Manual01_31",
+          "Manual01_32"
+        ]
+      },
+      {
+        "id": "89",
+        "pic_count": 1,
+        "image_count": 4,
+        "image_ids": [
+          "Manual02_0",
+          "Manual02_1",
+          "Manual02_2",
+          "Manual02_3"
+        ]
+      },
+      {
+        "id": "90",
+        "pic_count": 0,
+        "image_count": 1,
+        "image_ids": [
+          "Manual02_8"
+        ]
+      },
+      {
+        "id": "93",
+        "pic_count": 1,
+        "image_count": 3,
+        "image_ids": [
+          "Manual06_2",
+          "Manual06_3",
+          "Dish_washer_02"
+        ]
+      },
+      {
+        "id": "96",
+        "pic_count": 0,
+        "image_count": 1,
+        "image_ids": [
+          "Manual06_6"
+        ]
+      },
+      {
+        "id": "98",
+        "pic_count": 0,
+        "image_count": 2,
+        "image_ids": [
+          "Manual06_8",
+          "Manual06_9"
+        ]
+      },
+      {
+        "id": "99",
+        "pic_count": 2,
+        "image_count": 3,
+        "image_ids": [
+          "Manual06_12",
+          "Manual06_13",
+          "Manual06_14"
+        ]
+      },
+      {
+        "id": "100",
+        "pic_count": 1,
+        "image_count": 3,
+        "image_ids": [
+          "Manual06_9",
+          "Manual06_10",
+          "Manual06_13"
+        ]
+      },
+      {
+        "id": "101",
+        "pic_count": 1,
+        "image_count": 3,
+        "image_ids": [
+          "Dish_washer_04",
+          "Dish_washer_05",
+          "Dish_washer_06"
+        ]
+      },
+      {
+        "id": "102",
+        "pic_count": 1,
+        "image_count": 2,
+        "image_ids": [
+          "Manual06_19",
+          "Manual06_23"
+        ]
+      },
+      {
+        "id": "103",
+        "pic_count": 1,
+        "image_count": 3,
+        "image_ids": [
+          "Manual06_19",
+          "Manual06_23",
+          "Manual06_24"
+        ]
+      },
+      {
+        "id": "105",
+        "pic_count": 0,
+        "image_count": 4,
+        "image_ids": [
+          "Manual03_2",
+          "Manual03_3",
+          "Manual03_4",
+          "Manual03_6"
+        ]
+      },
+      {
+        "id": "108",
+        "pic_count": 0,
+        "image_count": 1,
+        "image_ids": [
+          "Manual03_0"
+        ]
+      },
+      {
+        "id": "109",
+        "pic_count": 0,
+        "image_count": 1,
+        "image_ids": [
+          "Manual03_0"
+        ]
+      },
+      {
+        "id": "111",
+        "pic_count": 4,
+        "image_count": 5,
+        "image_ids": [
+          "Manual03_6",
+          "Manual03_22",
+          "Manual03_23",
+          "Manual03_24",
+          "Manual03_25"
+        ]
+      },
+      {
+        "id": "112",
+        "pic_count": 0,
+        "image_count": 4,
+        "image_ids": [
+          "Manual03_2",
+          "Manual03_3",
+          "Manual03_4",
+          "Manual03_6"
+        ]
+      }
+    ],
+    "policy_answer_mismatches": []
+  }
+}

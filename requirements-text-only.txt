@@ -1,0 +1,3 @@
+# Text-only API runtime has no mandatory third-party package.
+# openpyxl is only needed when rebuilding assets from the human-checked spreadsheets.
+openpyxl>=3.1.2

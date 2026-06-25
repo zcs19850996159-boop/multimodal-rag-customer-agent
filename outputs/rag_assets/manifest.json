@@ -1,0 +1,239 @@
+{
+  "manual_count": 21,
+  "pic_mapping_count": 4390,
+  "manual_chunk_count": 6388,
+  "risk_case_count": 308,
+  "manuals": {
+    "EN_SUMMARY": {
+      "product": "英文汇总手册",
+      "source_file": "汇总英文手册.txt",
+      "parse_method": "multi_line:20:loose=0",
+      "text_chars": 1080584,
+      "raw_pic_count": 1783,
+      "raw_image_id_count": 1783,
+      "final_mapping_count": 1783,
+      "section_chunk_count": 2762,
+      "pic_context_chunk_count": 1783
+    },
+    "Manual01": {
+      "product": "空调",
+      "source_file": "空调手册.txt",
+      "parse_method": "ast",
+      "text_chars": 7385,
+      "raw_pic_count": 36,
+      "raw_image_id_count": 36,
+      "final_mapping_count": 36,
+      "section_chunk_count": 83,
+      "pic_context_chunk_count": 36
+    },
+    "Manual02": {
+      "product": "人体工学椅",
+      "source_file": "人体工学椅手册.txt",
+      "parse_method": "ast",
+      "text_chars": 556,
+      "raw_pic_count": 16,
+      "raw_image_id_count": 16,
+      "final_mapping_count": 16,
+      "section_chunk_count": 1,
+      "pic_context_chunk_count": 16
+    },
+    "Manual03": {
+      "product": "空气净化器",
+      "source_file": "空气净化器手册.txt",
+      "parse_method": "ast",
+      "text_chars": 2966,
+      "raw_pic_count": 27,
+      "raw_image_id_count": 27,
+      "final_mapping_count": 27,
+      "section_chunk_count": 28,
+      "pic_context_chunk_count": 27
+    },
+    "Manual04": {
+      "product": "吹风机",
+      "source_file": "吹风机手册.txt",
+      "parse_method": "ast",
+      "text_chars": 7415,
+      "raw_pic_count": 54,
+      "raw_image_id_count": 54,
+      "final_mapping_count": 54,
+      "section_chunk_count": 56,
+      "pic_context_chunk_count": 54
+    },
+    "Manual05": {
+      "product": "蒸汽清洁机",
+      "source_file": "蒸汽清洁机手册.txt",
+      "parse_method": "ast",
+      "text_chars": 3359,
+      "raw_pic_count": 17,
+      "raw_image_id_count": 17,
+      "final_mapping_count": 17,
+      "section_chunk_count": 24,
+      "pic_context_chunk_count": 17
+    },
+    "Manual06": {
+      "product": "洗碗机",
+      "source_file": "洗碗机手册.txt",
+      "parse_method": "ast",
+      "text_chars": 14114,
+      "raw_pic_count": 29,
+      "raw_image_id_count": 30,
+      "final_mapping_count": 29,
+      "section_chunk_count": 82,
+      "pic_context_chunk_count": 29
+    },
+    "Manual11": {
+      "product": "电钻",
+      "source_file": "电钻手册.txt",
+      "parse_method": "ast",
+      "text_chars": 10895,
+      "raw_pic_count": 26,
+      "raw_image_id_count": 26,
+      "final_mapping_count": 26,
+      "section_chunk_count": 41,
+      "pic_context_chunk_count": 26
+    },
+    "Manual14": {
+      "product": "健身单车",
+      "source_file": "健身单车手册.txt",
+      "parse_method": "ast",
+      "text_chars": 10824,
+      "raw_pic_count": 43,
+      "raw_image_id_count": 43,
+      "final_mapping_count": 43,
+      "section_chunk_count": 23,
+      "pic_context_chunk_count": 43
+    },
+    "Manual16": {
+      "product": "健身追踪器",
+      "source_file": "健身追踪器手册.txt",
+      "parse_method": "ast",
+      "text_chars": 12982,
+      "raw_pic_count": 57,
+      "raw_image_id_count": 57,
+      "final_mapping_count": 57,
+      "section_chunk_count": 89,
+      "pic_context_chunk_count": 57
+    },
+    "Manual17": {
+      "product": "冰箱",
+      "source_file": "冰箱手册.txt",
+      "parse_method": "ast",
+      "text_chars": 7541,
+      "raw_pic_count": 58,
+      "raw_image_id_count": 58,
+      "final_mapping_count": 58,
+      "section_chunk_count": 124,
+      "pic_context_chunk_count": 58
+    },
+    "Manual18": {
+      "product": "发电机",
+      "source_file": "发电机手册.txt",
+      "parse_method": "ast",
+      "text_chars": 9166,
+      "raw_pic_count": 102,
+      "raw_image_id_count": 101,
+      "final_mapping_count": 102,
+      "section_chunk_count": 62,
+      "pic_context_chunk_count": 102
+    },
+    "Manual21": {
+      "product": "功能键盘",
+      "source_file": "功能键盘手册.txt",
+      "parse_method": "ast",
+      "text_chars": 4213,
+      "raw_pic_count": 19,
+      "raw_image_id_count": 19,
+      "final_mapping_count": 19,
+      "section_chunk_count": 45,
+      "pic_context_chunk_count": 19
+    },
+    "Manual26": {
+      "product": "儿童电动摩托车",
+      "source_file": "儿童电动摩托车手册.txt",
+      "parse_method": "ast",
+      "text_chars": 5118,
+      "raw_pic_count": 23,
+      "raw_image_id_count": 23,
+      "final_mapping_count": 23,
+      "section_chunk_count": 28,
+      "pic_context_chunk_count": 23
+    },
+    "Manual27": {
+      "product": "蓝牙激光鼠标",
+      "source_file": "蓝牙激光鼠标手册.txt",
+      "parse_method": "ast",
+      "text_chars": 3254,
+      "raw_pic_count": 19,
+      "raw_image_id_count": 19,
+      "final_mapping_count": 19,
+      "section_chunk_count": 24,
+      "pic_context_chunk_count": 19
+    },
+    "Manual28": {
+      "product": "烤箱",
+      "source_file": "烤箱手册.txt",
+      "parse_method": "ast",
+      "text_chars": 6210,
+      "raw_pic_count": 30,
+      "raw_image_id_count": 30,
+      "final_mapping_count": 30,
+      "section_chunk_count": 10,
+      "pic_context_chunk_count": 30
+    },
+    "Manual29": {
+      "product": "相机",
+      "source_file": "相机手册.txt",
+      "parse_method": "ast",
+      "text_chars": 15839,
+      "raw_pic_count": 87,
+      "raw_image_id_count": 87,
+      "final_mapping_count": 87,
+      "section_chunk_count": 100,
+      "pic_context_chunk_count": 87
+    },
+    "Manual31": {
+      "product": "水泵",
+      "source_file": "水泵手册.txt",
+      "parse_method": "ast",
+      "text_chars": 5359,
+      "raw_pic_count": 78,
+      "raw_image_id_count": 78,
+      "final_mapping_count": 78,
+      "section_chunk_count": 52,
+      "pic_context_chunk_count": 78
+    },
+    "Manual36": {
+      "product": "可编程温控器",
+      "source_file": "可编程温控器手册.txt",
+      "parse_method": "ast",
+      "text_chars": 5097,
+      "raw_pic_count": 57,
+      "raw_image_id_count": 58,
+      "final_mapping_count": 58,
+      "section_chunk_count": 46,
+      "pic_context_chunk_count": 58
+    },
+    "Manual38": {
+      "product": "VR头显",
+      "source_file": "VR头显手册.txt",
+      "parse_method": "ast",
+      "text_chars": 5030,
+      "raw_pic_count": 10,
+      "raw_image_id_count": 10,
+      "final_mapping_count": 10,
+      "section_chunk_count": 34,
+      "pic_context_chunk_count": 10
+    },
+    "Manual40": {
+      "product": "摩托艇",
+      "source_file": "摩托艇手册.txt",
+      "parse_method": "ast",
+      "text_chars": 6972,
+      "raw_pic_count": 35,
+      "raw_image_id_count": 35,
+      "final_mapping_count": 35,
+      "section_chunk_count": 67,
+      "pic_context_chunk_count": 35
+    }
+  }
+}
