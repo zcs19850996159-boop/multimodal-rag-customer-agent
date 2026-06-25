@@ -64,7 +64,7 @@
   ],
   "checks": {
     "python_syntax": "passed",
-    "official_api_contract": "passed",
+    "api_contract": "passed",
     "rag_asset_check": "passed",
     "public_repository_secret_scan": "passed",
     "comment_coverage": "see docs/COMMENT_COVERAGE_REPORT.md"
@@ -74,6 +74,7 @@
     "docs/RUNNING_GUIDE.md",
     "docs/ALGORITHM_EXPLANATION.md",
     "docs/COMMENT_COVERAGE_REPORT.md",
-    "docs/technical/README.md"
+    "docs/technical/README.md",
+    "docs/technical/13_enterprise_readiness.md"
   ]
 }

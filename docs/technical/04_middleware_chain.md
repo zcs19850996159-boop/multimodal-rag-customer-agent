@@ -19,7 +19,7 @@
 | 9 | RAG 构建 | route + question | evidence pack | 无证据降级 |
 | 10 | 图片选择 | evidence pack | image_ids | 校验数量与来源 |
 | 11 | LLM 生成 | evidence + constraints | answer | 超时/失败返回错误 |
-| 12 | 后校验 | answer + images | answer_check | 标记问题，避免提交坏格式 |
+| 12 | 后校验 | answer + images | answer_check | 标记问题，避免返回坏格式 |
 
 ## 3. 图片中间件
 
@@ -38,9 +38,9 @@
 - 能解释就解释：返回 route 和 answer_check，便于定位问题。
 - 不静默吞错：日志记录模型和接口异常。
 
-## 5. 对评分的作用
+## 5. 对质量治理的作用
 
-官方评分关注回答整体质量和图片帮助程度。中间件链路可以把“答错”拆成可定位问题：
+业务验收关注回答整体质量、证据可靠性和图片帮助程度。中间件链路可以把“答错”拆成可定位问题：
 
 - 错路由：route 错。
 - 文字漏答：evidence 或 prompt 问题。

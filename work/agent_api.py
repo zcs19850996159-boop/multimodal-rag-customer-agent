@@ -828,7 +828,7 @@ Content-Type: application/json
     <tr><th>字段</th><th>说明</th></tr>
     <tr><td>answer</td><td>模型生成的客服回答</td></tr>
     <tr><td>images</td><td>答案末尾需要引用的图片 ID 列表</td></tr>
-    <tr><td>ret</td><td>比赛提交格式：&quot;答案&quot;, [&quot;图片ID&quot;]</td></tr>
+    <tr><td>ret</td><td>兼容导出格式：&quot;答案&quot;, [&quot;图片ID&quot;]</td></tr>
     <tr><td>route</td><td>路由结果，如 policy_service/manual 和 manual_id</td></tr>
     <tr><td>answer_check</td><td>PIC 数量、图片数量和约束校验结果</td></tr>
   </table>
@@ -1007,7 +1007,7 @@ Content-Type: application/json
     <tr><th>字段</th><th>说明</th></tr>
     <tr><td>answer</td><td>模型生成的客服回答</td></tr>
     <tr><td>images</td><td>答案末尾需要引用的图片 ID 列表</td></tr>
-    <tr><td>ret</td><td>比赛提交格式：&quot;答案&quot;, [&quot;图片ID&quot;]</td></tr>
+    <tr><td>ret</td><td>兼容导出格式：&quot;答案&quot;, [&quot;图片ID&quot;]</td></tr>
     <tr><td>route</td><td>路由结果，如 policy_service/manual 和 manual_id</td></tr>
     <tr><td>input_images</td><td>图片接收数量、可用数量、是否参与、视觉上下文摘要</td></tr>
     <tr><td>answer_check</td><td>PIC 数量、图片数量和约束校验结果</td></tr>
@@ -1417,7 +1417,7 @@ def render_docs_html_v4() -> str:
     "timestamp": 1741008000
   }
 }</pre>
-  <p>为便于比赛验证与系统调试，当前实现会在 data 中额外返回 <code>images</code>、<code>ret</code>、<code>route</code>、<code>input_images</code>、<code>answer_check</code> 等字段；这些字段不影响标准调用方读取 <code>answer/session_id/timestamp</code>。</p>
+  <p>为便于系统集成与调试，当前实现会在 data 中额外返回 <code>images</code>、<code>ret</code>、<code>route</code>、<code>input_images</code>、<code>answer_check</code> 等字段；这些字段不影响标准调用方读取 <code>answer/session_id/timestamp</code>。</p>
 
   <h2>6. PowerShell 调用示例</h2>
   <pre>$headers = @{

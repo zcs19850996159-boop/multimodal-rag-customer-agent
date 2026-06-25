@@ -49,4 +49,4 @@
 
 ## 说明
 
-核心实现文件中保留必要的局部注释，复杂算法与工程设计说明集中放在 `work/algorithm_commentary.py` 和 `docs/ALGORITHM_EXPLANATION.md` 中，便于评审系统性阅读关键算法、RAG 策略、图片选择、幻觉抑制和多轮记忆管理逻辑。
+核心实现文件中保留必要的局部注释，复杂算法与工程设计说明集中放在 `work/algorithm_commentary.py` 和 `docs/ALGORITHM_EXPLANATION.md` 中，便于工程团队系统性阅读关键算法、RAG 策略、图片选择、幻觉抑制和多轮记忆管理逻辑。

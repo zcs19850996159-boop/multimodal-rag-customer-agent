@@ -2,7 +2,7 @@
 
 ## 1. API 定位
 
-Gateway API 是评审和真实业务系统接入智能体的唯一入口。系统不暴露内部 RAG、视觉模型、图片选择器或 DeepSeek 调用细节，而是统一通过 `POST /chat` 完成多模态对话交互。
+Gateway API 是业务系统、客服工作台和测试工具接入智能体的唯一入口。系统不暴露内部 RAG、视觉模型、图片选择器或 DeepSeek 调用细节，而是统一通过 `POST /chat` 完成多模态对话交互。
 
 ## 2. 核心端点
 
@@ -25,7 +25,7 @@ Content-Type: application/json
 | --- | --- |
 | `answer` | 给用户看的最终自然语言回答 |
 | `images` | 答案引用的手册图片 ID 列表 |
-| `ret` | 比赛提交格式：`"答案", ["图片ID"]` |
+| `ret` | 兼容导出格式：`"答案", ["图片ID"]` |
 | `route` | 路由类型、手册 ID、置信度和 top manuals |
 | `selector` | 图片选择器输出、置信度、候选图片 ID |
 | `memory` | 是否追问、手册记忆、政策主题 |
@@ -37,7 +37,7 @@ Content-Type: application/json
 
 ### 5.1 文本优先，图片增强
 
-由于 A 榜题目主要是文本输入，系统默认保持文本 RAG 主链路稳定。图片不是强行影响所有问题，而是根据问题类型进入不同分支：
+系统默认保持文本 RAG 主链路稳定。图片不是强行影响所有问题，而是根据问题类型进入不同分支：
 
 - 没有图片：完全走原文本链路。
 - 图片 + “图里显示什么”：进入 `image_understanding` 直答。
@@ -45,7 +45,7 @@ Content-Type: application/json
 
 ### 5.2 JSON 格式兼容
 
-为了评审调用方便，系统兼容多种字段：
+为了便于不同客户端接入，系统兼容多种字段：
 
 - `question`、`text`、`query` 都可以作为用户问题字段。
 - `images`、`image`、`image_base64` 都可以作为图片字段。

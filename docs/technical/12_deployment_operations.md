@@ -37,7 +37,7 @@ bash work/start_all_services.sh
 
 ## 4. 生产部署建议
 
-当前 API 已经可以在服务器上运行。正式评审或真实业务部署建议：
+当前 API 已经可以在服务器上运行。生产或准生产部署建议：
 
 - 使用 Nginx 反向代理到 8765。
 - 开启 HTTPS。
@@ -65,4 +65,4 @@ bash work/start_all_services.sh
 | `image_input_enabled=false` | 检查视觉服务、环境变量、VISION_API_KEY |
 | 图片上传失败 | 检查 Base64、MIME、大小限制 |
 | 手册题无答案 | 检查路由、证据构建、DeepSeek key |
-| 选图错误 | 检查 selector 输出、pic_mapping、人工样例 |
+| 选图错误 | 检查 selector 输出、pic_mapping、人工审核样例 |

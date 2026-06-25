@@ -1,6 +1,6 @@
 # 多模态客服智能体详细运行说明
 
-本文档用于评审在隔离环境中部署和复现多模态客服智能体，覆盖环境配置、依赖安装、启动步骤、接口验证、离线自检和常见问题。
+本文档用于工程部署、隔离环境复现和接口验收，覆盖环境配置、依赖安装、服务启动、接口验证、离线自检和常见问题处理。
 
 ## 1. 运行模式
 
@@ -11,7 +11,7 @@
 | 文本/RAG 模式 | 验证客服政策、中文手册、英文手册、多轮对话、幻觉抑制 | 不需要 | 设置 `VISION_ENABLED=0`，仅启动 API 服务 |
 | 完整多模态模式 | 验证文本 + Base64 图片输入 | 建议需要 | 启动本地 Qwen2.5-VL 视觉服务，并由 API 服务调用 |
 
-如果只验证官方 A/B 榜文本题，文本/RAG 模式即可运行；如果需要验证接口定义中的图片字段，请使用完整多模态模式。
+如果只需要验证文本客服和产品知识库问答，文本/RAG 模式即可运行；如果需要验证图片上传和视觉理解，请使用完整多模态模式。
 
 ## 2. 环境要求
 
@@ -20,13 +20,13 @@
 - Python 3.10 或以上，推荐 Python 3.11/3.12。
 - Linux、Windows、macOS 均可运行文本/RAG 模式。
 - DeepSeek API Key，用于答案生成、证据约束生成和图片选择。
-- 默认端口：API 服务 `8765`，可选公网代理端口 `6006`，本地视觉服务 `8001`。
+- 默认端口：API 服务 `8765`，本地视觉服务 `8001`。
 
 完整多模态环境：
 
 - Linux + NVIDIA GPU。
 - CUDA/PyTorch 与服务器驱动匹配。
-- 本地视觉模型目录，默认可配置为 `/root/autodl-tmp/models/Qwen2.5-VL-3B-Instruct`。
+- 本地视觉模型目录，建议使用 Qwen2.5-VL-3B-Instruct 或兼容的 OpenAI-style 视觉服务。
 
 ## 3. 安装依赖
 
@@ -71,13 +71,14 @@ cp .env.example .env
 | `DEEPSEEK_API_KEY` | 是 | `sk-...` | DeepSeek API Key |
 | `DEEPSEEK_MODEL` | 否 | `deepseek-chat` | 文本生成模型 |
 | `KAFU_API_TOKEN` | 生产必填 | `sk_kafu_xxx` | `/chat` Bearer Token |
+| `API_AUTH_REQUIRED` | 否 | `1` | 是否强制启用 Bearer Token |
 | `AGENT_HOST` | 否 | `0.0.0.0` | API 监听地址 |
 | `AGENT_PORT` | 否 | `8765` | API 监听端口 |
 | `VISION_ENABLED` | 否 | `1` | 是否启用图片理解 |
 | `VISION_BASE_URL` | 图片模式必填 | `http://127.0.0.1:8001/v1` | OpenAI-compatible 视觉服务地址 |
 | `VISION_MODEL` | 图片模式必填 | `Qwen2.5-VL-3B-Instruct` | 视觉模型名称 |
 | `VISION_API_KEY` | 图片模式必填 | `local` | 本地视觉服务认证占位 |
-| `VISION_MODEL_PATH` | 图片模式必填 | `/root/autodl-tmp/models/Qwen2.5-VL-3B-Instruct` | 本地模型路径 |
+| `VISION_MODEL_PATH` | 图片模式必填 | `/path/to/Qwen2.5-VL-3B-Instruct` | 本地模型路径 |
 
 Linux 可用以下方式加载 `.env`：
 
@@ -197,12 +198,12 @@ python tools/comment_coverage.py
 - `manual_chunks.jsonl`：手册正文切片。
 - `manual_chunks_extra.jsonl`：补充切片。
 - `pic_mapping.csv/jsonl`：手册图片 ID 与位置映射。
-- `english_pic_captions.jsonl`、`human_caption_index.jsonl`：英文手册和人工核对 caption。
+- `english_pic_captions.jsonl`、`human_caption_index.jsonl`：英文手册和审核 caption。
 - `reviewed_supervision_examples_v2.jsonl`、`reviewed_sft_messages.jsonl`：人工复核后的监督样例。
 - `question_review_*`：逐题核查和图片约束规则。
 - `risk_cases.jsonl`：低证据、越界和易错问题样例。
 
-这些资产用于检索、路由、图片选择和约束生成，不依赖提交后人工后处理。
+这些资产用于检索、路由、图片选择和约束生成，不依赖响应后的人工后处理。
 
 ## 9. 常见问题
 
